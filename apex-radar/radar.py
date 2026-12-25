@@ -55,3 +55,20 @@ def direction(line):
     if re.search(r"faster", l): return 1
     return -d if re.search(LOWER_IS_GOOD, l) else d
 
+def changes(posts):
+    out = []
+    for p in posts:
+        if not re.search(r"patch|update|notes", p["title"], re.I): continue
+        current = []
+        for line in lines(p["contents"]):
+            names = found(line)
+            heading = len(line) < 40 and (not line.endswith(".") or line in names)
+            if heading and names: current = names; continue
+            if heading and re.search(r"weapons|legends|maps?$|modes|ranked|bug|fix|quality|store|audio|loot", line, re.I):
+                current = []; continue
+            d = direction(line)
+            if d:
+                for n in names or current:
+                    out.append({"name": n, "dir": d, "date": p["date"], "line": line, "url": p["url"], "post": p["gid"]})
+    return out
+
