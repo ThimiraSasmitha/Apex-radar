@@ -82,3 +82,25 @@ def usage(now):
                 rows[r["name"]] = (t, float(r["usage_percent"]))
     return {k: v[1] for k, v in rows.items()}
 
+def predict(ch, now, use):
+    res = []
+    for n in CFG["legends"] + CFG["weapons"]:
+        mine = [c for c in ch if c["name"] == n and c["date"] < now]
+        # half-life of 60 days; cap each post so one rework can't swamp the score
+        net = {}
+        for c in mine: net[(c["post"], c["date"])] = net.get((c["post"], c["date"]), 0) + c["dir"]
+        trend = sum(max(-3, min(3, v)) * 0.5 ** ((now - d) / (60 * DAY)) for (_, d), v in net.items())
+        score, why = -0.35 * trend, []
+        if abs(trend) >= 0.5:
+            why.append(f"recently {'buffed' if trend > 0 else 'nerfed'} (trend {trend:+.1f})")
+        if n in use:
+            # thresholds are starting guesses: tune them against backtests
+            high, low = (8, 2) if n in CFG["legends"] else (12, 3)
+            if use[n] >= high: score -= 2; why.append(f"usage high at {use[n]}%")
+            elif use[n] <= low: score += 1.5; why.append(f"usage low at {use[n]}%")
+        if abs(score) >= 0.4:
+            conf = "medium" if n in use and abs(score) >= 1.5 else "low"
+            res.append({"name": n, "call": "buff" if score > 0 else "nerf", "score": round(score, 2),
+                        "confidence": conf, "why": "; ".join(why), "evidence": mine[-3:]})
+    return sorted(res, key=lambda r: -abs(r["score"]))
+
