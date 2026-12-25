@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 """Apex Radar: pull patch notes, score balance pressure, guess the next patch."""
 import argparse, csv, html, json, re, time, urllib.parse, urllib.request
 from datetime import datetime, timezone
@@ -91,7 +91,7 @@ def predict(ch, now, use):
         net = {}
         for c in mine: net[(c["post"], c["date"])] = net.get((c["post"], c["date"]), 0) + c["dir"]
         trend = sum(max(-3, min(3, v)) * 0.5 ** ((now - d) / (60 * DAY)) for (_, d), v in net.items())
-        score, why = -0.35 * trend, []
+        score, why = 0.35 * trend, []
         if abs(trend) >= 0.5:
             why.append(f"recently {'buffed' if trend > 0 else 'nerfed'} (trend {trend:+.1f})")
         if n in use:
@@ -114,7 +114,7 @@ def clashes(ch, now):
 def backtest(ch):
     """Replay history: predict each patch from earlier ones only."""
     hit = total = 0
-    for date in sorted({c["date"] for c in ch})[3:]:
+    for date in sorted({c["date"] for c in ch})[-20:]:
         calls = {r["name"]: r["call"] for r in predict(ch, date, {})[:10]}
         actual = {}
         for c in ch:

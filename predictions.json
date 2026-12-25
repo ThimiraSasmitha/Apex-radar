@@ -1,0 +1,401 @@
+{
+ "made": "2026-12-25T06:14:37.971783+00:00",
+ "predictions": [
+  {
+   "name": "C.A.R.",
+   "call": "nerf",
+   "score": -2.87,
+   "confidence": "medium",
+   "why": "recently nerfed (trend -2.5); usage high at 20.8%",
+   "evidence": [
+    {
+     "name": "C.A.R.",
+     "dir": -1,
+     "date": 1796850515,
+     "line": "Increased hipfire spread (min/max/bloom rate)",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137111927",
+     "post": "1851729137111927"
+    },
+    {
+     "name": "C.A.R.",
+     "dir": 1,
+     "date": 1796850515,
+     "line": "First draw (time between pick-up and fire) time increased",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137111927",
+     "post": "1851729137111927"
+    },
+    {
+     "name": "C.A.R.",
+     "dir": -1,
+     "date": 1797271102,
+     "line": "We saw a lot of discourse around the recent nerfs to the Nemesis and C.A.R. and wanted to provide more insight into why our teams decided these changes were necessary.",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137130380",
+     "post": "1851729137130380"
+    }
+   ]
+  },
+  {
+   "name": "Axle",
+   "call": "nerf",
+   "score": -1.4,
+   "confidence": "low",
+   "why": "recently nerfed (trend -4.0)",
+   "evidence": [
+    {
+     "name": "Axle",
+     "dir": -1,
+     "date": 1793645933,
+     "line": "If the Kickstart drone locks on immediately after being deployed, the resulting knock-up is significantly decreased",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    },
+    {
+     "name": "Axle",
+     "dir": -1,
+     "date": 1793645933,
+     "line": "Reduced max knock-up magnitude from 700 to 650",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    },
+    {
+     "name": "Axle",
+     "dir": -1,
+     "date": 1793645933,
+     "line": "Reduced max drone chase time from 10 to 8s (meaning it\u2019ll give-up on an active chase 2s sooner)",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    }
+   ]
+  },
+  {
+   "name": "Nemesis",
+   "call": "nerf",
+   "score": -1.38,
+   "confidence": "low",
+   "why": "recently nerfed (trend -3.9)",
+   "evidence": [
+    {
+     "name": "Nemesis",
+     "dir": -1,
+     "date": 1796850515,
+     "line": "Purple and gold magazines decreased to 28 (was 32)",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137111927",
+     "post": "1851729137111927"
+    },
+    {
+     "name": "Nemesis",
+     "dir": -1,
+     "date": 1796850515,
+     "line": "Corrupted magazine decreased to 32 (was 36)",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137111927",
+     "post": "1851729137111927"
+    },
+    {
+     "name": "Nemesis",
+     "dir": -1,
+     "date": 1797271102,
+     "line": "We saw a lot of discourse around the recent nerfs to the Nemesis and C.A.R. and wanted to provide more insight into why our teams decided these changes were necessary.",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137130380",
+     "post": "1851729137130380"
+    }
+   ]
+  },
+  {
+   "name": "Hemlok",
+   "call": "nerf",
+   "score": -0.96,
+   "confidence": "low",
+   "why": "recently nerfed (trend -2.8)",
+   "evidence": [
+    {
+     "name": "Hemlok",
+     "dir": -1,
+     "date": 1793645933,
+     "line": "Elite variant removed from all gamemodes",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    },
+    {
+     "name": "Hemlok",
+     "dir": -1,
+     "date": 1793645933,
+     "line": "Removed Automatic & Breach Charge firing modes",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    },
+    {
+     "name": "Hemlok",
+     "dir": -1,
+     "date": 1793645933,
+     "line": "Removed integrated silencer",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    }
+   ]
+  },
+  {
+   "name": "Lifeline",
+   "call": "buff",
+   "score": 0.61,
+   "confidence": "low",
+   "why": "recently buffed (trend +1.7)",
+   "evidence": [
+    {
+     "name": "Lifeline",
+     "dir": 1,
+     "date": 1793645933,
+     "line": "LVL 2 - BattPack (+1 battery slots) replaced by Enhanced Radio (moved from LVL3) (Increased assign distance)",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    },
+    {
+     "name": "Lifeline",
+     "dir": 1,
+     "date": 1793645933,
+     "line": "LVL 2 - Improved Flight provides better glide handling and increased duration",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    },
+    {
+     "name": "Lifeline",
+     "dir": 1,
+     "date": 1793645933,
+     "line": "LVL 3 - Tactical Cooldown (Reduce Tactical cooldown by 10 seconds) replaced by Revive Shield (D.O.C. deploys shield while reviving)",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    }
+   ]
+  },
+  {
+   "name": "Prowler",
+   "call": "nerf",
+   "score": -0.59,
+   "confidence": "low",
+   "why": "recently nerfed (trend -1.7)",
+   "evidence": [
+    {
+     "name": "Prowler",
+     "dir": -1,
+     "date": 1793645933,
+     "line": "Increased recoil",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    },
+    {
+     "name": "Prowler",
+     "dir": -1,
+     "date": 1793645933,
+     "line": "Removed Selectfire Hop-Up",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    },
+    {
+     "name": "Prowler",
+     "dir": -1,
+     "date": 1793645933,
+     "line": "Reduced rate of fire multiplier from 1.2x to 1.1x on:",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    }
+   ]
+  },
+  {
+   "name": "Revenant",
+   "call": "buff",
+   "score": 0.57,
+   "confidence": "low",
+   "why": "recently buffed (trend +1.6)",
+   "evidence": [
+    {
+     "name": "Revenant",
+     "dir": 1,
+     "date": 1793645933,
+     "line": "LVL 2 - Ultimate Cooldown (Ultimate cooldown reduced by 30s) replaced by Ever Lasting (10s Ult extension time on knock)",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    },
+    {
+     "name": "Revenant",
+     "dir": 1,
+     "date": 1793645933,
+     "line": "LVL 3 - Tactical Cooldown (Tactical cooldown reduced by 5s) replaced by Silence (Landing from a Tactical leap releases an AOE pulse that silences enemies)",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    },
+    {
+     "name": "Revenant",
+     "dir": 1,
+     "date": 1793645933,
+     "line": "LVL 3 - Agile Assassin (Tactical attack and charge time faster) replaced by No Escape (Tactical refreshes when an enemy is marked by Passive)",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    }
+   ]
+  },
+  {
+   "name": "Mozambique",
+   "call": "buff",
+   "score": 0.57,
+   "confidence": "low",
+   "why": "recently buffed (trend +1.6)",
+   "evidence": [
+    {
+     "name": "Mozambique",
+     "dir": 1,
+     "date": 1793645933,
+     "line": "Damage per pellet increased from 17 to 18",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    },
+    {
+     "name": "Mozambique",
+     "dir": 1,
+     "date": 1793645933,
+     "line": "Decreased reload speed",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    },
+    {
+     "name": "Mozambique",
+     "dir": 1,
+     "date": 1793645933,
+     "line": "Added Executioner Hop-Up",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    }
+   ]
+  },
+  {
+   "name": "L-STAR",
+   "call": "nerf",
+   "score": -0.51,
+   "confidence": "low",
+   "why": "recently nerfed (trend -1.5)",
+   "evidence": [
+    {
+     "name": "L-STAR",
+     "dir": -1,
+     "date": 1793645933,
+     "line": "Base stockpile size reduced from 168 to 88",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    },
+    {
+     "name": "L-STAR",
+     "dir": 1,
+     "date": 1793645933,
+     "line": "Stockpile clip recharge time decreased from 22s to 18s",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    },
+    {
+     "name": "L-STAR",
+     "dir": -1,
+     "date": 1793645933,
+     "line": "Removed Redline Hop-Up",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    }
+   ]
+  },
+  {
+   "name": "Bloodhound",
+   "call": "buff",
+   "score": 0.49,
+   "confidence": "low",
+   "why": "recently buffed (trend +1.4)",
+   "evidence": [
+    {
+     "name": "Bloodhound",
+     "dir": -1,
+     "date": 1787356783,
+     "line": "Will reduce cloak visibility while in dome",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1841579228670387",
+     "post": "1841579228670387"
+    },
+    {
+     "name": "Bloodhound",
+     "dir": 1,
+     "date": 1787356783,
+     "line": "Tactical scan will be increased by 1 second",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1841579228670387",
+     "post": "1841579228670387"
+    },
+    {
+     "name": "Bloodhound",
+     "dir": 1,
+     "date": 1787356783,
+     "line": "Scans will provide more frequent snapshots that fade over time",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1841579228670387",
+     "post": "1841579228670387"
+    }
+   ]
+  },
+  {
+   "name": "Alter",
+   "call": "buff",
+   "score": 0.45,
+   "confidence": "low",
+   "why": "recently buffed (trend +1.3)",
+   "evidence": [
+    {
+     "name": "Alter",
+     "dir": 1,
+     "date": 1777915911,
+     "line": "Dev note: At the highest levels of play, Alter has been a consistent performer who shakes up fights by being extremely evasive, standing above many of the other legends in her class thanks to the team utility and safety she provides. Though we feel like her playstyle drives a fun player fantasy, we want to incorporate a bit more risk into her gameplay formula, making her cunning escapes not quite as \u201cfree\u201d as they have felt before.",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1831432155578176",
+     "post": "1831432155578176"
+    },
+    {
+     "name": "Alter",
+     "dir": 1,
+     "date": 1793645933,
+     "line": "Capture is Contested when more than one team is present in the Zone",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    },
+    {
+     "name": "Alter",
+     "dir": 1,
+     "date": 1793645933,
+     "line": "Capture Progress is faster when multiple teammates are present",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    }
+   ]
+  },
+  {
+   "name": "Rampart",
+   "call": "buff",
+   "score": 0.4,
+   "confidence": "low",
+   "why": "recently buffed (trend +1.2)",
+   "evidence": [
+    {
+     "name": "Rampart",
+     "dir": -1,
+     "date": 1785775720,
+     "line": "Wall deployment time reduced by 0.5s",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1839676055895320",
+     "post": "1839676055895320"
+    },
+    {
+     "name": "Rampart",
+     "dir": 1,
+     "date": 1785775720,
+     "line": "Increased base move speed while firing or spinning Sheila (was 70, now 104)",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1839676055895320",
+     "post": "1839676055895320"
+    },
+    {
+     "name": "Rampart",
+     "dir": 1,
+     "date": 1785775720,
+     "line": "This matches the previous movement speed with the Ramped Up Upgrade. Ramped Up still upgrades base move speed by the same amount as before (takes you from 104 to 139)",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1839676055895320",
+     "post": "1839676055895320"
+    }
+   ]
+  }
+ ]
+}
