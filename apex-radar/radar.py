@@ -26,3 +26,8 @@ def fetch(known):
         time.sleep(1)
     return known
 
+def lines(text):
+    text = re.sub(r"\[/?(p|h\d|list|olist)[^\]]*\]|\[\*\]|<br\s*/?>|</(p|li|h\d)>", "\n", text)
+    text = re.sub(r"\[[^\]]*\]|<[^>]+>|\{STEAM[^}]*\}\S*", "", text)
+    return [l.strip(" -*•\t") for l in html.unescape(text).split("\n") if l.strip(" -*•\t")]
+
