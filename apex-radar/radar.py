@@ -37,3 +37,21 @@ def found(line):
 
 LOWER_IS_GOOD = r"cooldown|reload|recoil|delay|charge time|wind.?up|cost|spread|deploy time|cast time|draw time"
 
+def direction(line):
+    """+1 buff, -1 nerf, 0 unknown. A heuristic, not real comprehension."""
+    l = line.lower()
+    if re.match(r"fixed|fix:", l): return 0
+    if re.search(r"\bbuff", l): return 1
+    if re.search(r"\bnerf", l): return -1
+    up = bool(re.search(r"increas|raised|faster|longer|\bmore\b|added|now can|can now", l))
+    down = bool(re.search(r"reduc|decreas|lower|slower|shorter|fewer|removed|no longer", l))
+    nums = re.search(r"(\d+\.?\d*)\D{0,12}?(?:to|->|→|>>)\s*(\d+\.?\d*)", l)
+    if nums and not (up or down):
+        a, b = map(float, nums.groups())
+        up, down = b > a, b < a
+    if up == down: return 0
+    d = 1 if up else -1
+    if re.search(r"slower", l): return -1
+    if re.search(r"faster", l): return 1
+    return -d if re.search(LOWER_IS_GOOD, l) else d
+
