@@ -1,9 +1,6 @@
 # Apex Radar
 Run: `python radar.py` (Python 3.9+, no installs), then open `report.html`.
 
-**Keep it updating:** push this folder to a GitHub repo as its root. The workflow runs every 6 hours.
-If the push step fails, allow "Read and write permissions" under Settings > Actions > General.
-
 **Add usage data (matters most):** add rows to `meta.csv` with pick or loadout rates from a tracker site.
 Rows older than 45 days are ignored.
 
