@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 """Apex Radar: pull patch notes, score balance pressure, guess the next patch."""
 import argparse, csv, html, json, re, time, urllib.parse, urllib.request
 from datetime import datetime, timezone
