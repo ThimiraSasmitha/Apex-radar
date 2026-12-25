@@ -139,4 +139,3 @@ b{{display:inline-block;width:3rem}}.buff{{color:#1a9b6c}}.nerf{{color:#e0483e}}
 <p>Updated {datetime.now(timezone.utc):%d %b %Y %H:%M} UTC from {n_posts} posts. Backtest: {e(score)}.</p>
 {rows or "<p>No calls yet. Run a fetch or add usage data to meta.csv.</p>"}
 <h2>Possible clashes</h2><ul>{"".join(f"<li>{e(c)}</li>" for c in clash) or "<li>None flagged.</li>"}</ul>"""
-
