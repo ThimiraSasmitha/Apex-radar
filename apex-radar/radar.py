@@ -110,3 +110,33 @@ def clashes(ch, now):
     return [f"{a} ({total[a]:+d}) vs its counterpart {b} ({total[b]:+d}) over 90 days"
             for a, b in CFG["counters"] if abs(total[a] - total[b]) >= 4]
 
+def backtest(ch):
+    """Replay history: predict each patch from earlier ones only."""
+    hit = total = 0
+    for date in sorted({c["date"] for c in ch})[3:]:
+        calls = {r["name"]: r["call"] for r in predict(ch, date, {})[:10]}
+        actual = {}
+        for c in ch:
+            if c["date"] == date: actual[c["name"]] = actual.get(c["name"], 0) + c["dir"]
+        for n, v in actual.items():
+            if v and n in calls:
+                total += 1; hit += (v > 0) == (calls[n] == "buff")
+    return f"{hit}/{total} directions right ({hit/total:.0%}); a coin flip is about 50%" if total else "not enough history yet"
+
+def report(preds, clash, score, n_posts):
+    e = html.escape
+    rows = "".join(
+        f"<details><summary><b class='{p['call']}'>{p['call']}</b> {e(p['name'])} <small>{p['confidence']} confidence</small></summary>"
+        f"<p>{e(p['why'])}</p><ul>" + "".join(
+            f"<li><a href='{e(c['url'])}'>{datetime.fromtimestamp(c['date'], timezone.utc):%d %b %Y}</a>: {e(c['line'])}</li>"
+            for c in p["evidence"]) + "</ul></details>" for p in preds[:20])
+    return f"""<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Apex Radar</title><style>
+:root{{color-scheme:light dark}}body{{font:16px/1.5 system-ui;max-width:44rem;margin:auto;padding:1rem}}
+details{{border-bottom:1px solid #8886;padding:.6rem 0}}summary{{cursor:pointer}}
+b{{display:inline-block;width:3rem}}.buff{{color:#1a9b6c}}.nerf{{color:#e0483e}}</style>
+<h1>Apex Radar: next patch guesses</h1>
+<p>Updated {datetime.now(timezone.utc):%d %b %Y %H:%M} UTC from {n_posts} posts. Backtest: {e(score)}.</p>
+{rows or "<p>No calls yet. Run a fetch or add usage data to meta.csv.</p>"}
+<h2>Possible clashes</h2><ul>{"".join(f"<li>{e(c)}</li>" for c in clash) or "<li>None flagged.</li>"}</ul>"""
+
