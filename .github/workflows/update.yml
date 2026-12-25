@@ -12,7 +12,7 @@ jobs:
         with: {python-version: "3.12"}
       - run: python radar.py
       - run: |
-          git config user.name radar-bot
-          git config user.email radar-bot@users.noreply.github.com
+          git config user.name "github-actions[bot]"
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
           git add data report.html predictions.json
           git diff --cached --quiet || (git commit -m "update radar" && git push)
