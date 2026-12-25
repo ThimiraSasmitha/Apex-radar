@@ -1,10 +1,10 @@
 {
- "made": "2026-12-25T06:14:37.971783+00:00",
+ "made": "2026-12-25T14:03:09.499938+00:00",
  "predictions": [
   {
    "name": "C.A.R.",
    "call": "nerf",
-   "score": -2.87,
+   "score": -2.86,
    "confidence": "medium",
    "why": "recently nerfed (trend -2.5); usage high at 20.8%",
    "evidence": [
@@ -37,7 +37,7 @@
   {
    "name": "Axle",
    "call": "nerf",
-   "score": -1.4,
+   "score": -1.39,
    "confidence": "low",
    "why": "recently nerfed (trend -4.0)",
    "evidence": [
@@ -70,7 +70,7 @@
   {
    "name": "Nemesis",
    "call": "nerf",
-   "score": -1.38,
+   "score": -1.37,
    "confidence": "low",
    "why": "recently nerfed (trend -3.9)",
    "evidence": [
@@ -105,7 +105,7 @@
    "call": "nerf",
    "score": -0.96,
    "confidence": "low",
-   "why": "recently nerfed (trend -2.8)",
+   "why": "recently nerfed (trend -2.7)",
    "evidence": [
     {
      "name": "Hemlok",
