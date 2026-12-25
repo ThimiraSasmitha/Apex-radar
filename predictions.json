@@ -1,5 +1,5 @@
 {
- "made": "2026-12-25T14:03:09.499938+00:00",
+ "made": "2026-12-25T22:58:56.288322+00:00",
  "predictions": [
   {
    "name": "C.A.R.",
@@ -37,7 +37,7 @@
   {
    "name": "Axle",
    "call": "nerf",
-   "score": -1.39,
+   "score": -1.38,
    "confidence": "low",
    "why": "recently nerfed (trend -4.0)",
    "evidence": [
@@ -169,7 +169,7 @@
   {
    "name": "Prowler",
    "call": "nerf",
-   "score": -0.59,
+   "score": -0.58,
    "confidence": "low",
    "why": "recently nerfed (trend -1.7)",
    "evidence": [
@@ -194,39 +194,6 @@
      "dir": -1,
      "date": 1793645933,
      "line": "Reduced rate of fire multiplier from 1.2x to 1.1x on:",
-     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
-     "post": "1847920302249345"
-    }
-   ]
-  },
-  {
-   "name": "Revenant",
-   "call": "buff",
-   "score": 0.57,
-   "confidence": "low",
-   "why": "recently buffed (trend +1.6)",
-   "evidence": [
-    {
-     "name": "Revenant",
-     "dir": 1,
-     "date": 1793645933,
-     "line": "LVL 2 - Ultimate Cooldown (Ultimate cooldown reduced by 30s) replaced by Ever Lasting (10s Ult extension time on knock)",
-     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
-     "post": "1847920302249345"
-    },
-    {
-     "name": "Revenant",
-     "dir": 1,
-     "date": 1793645933,
-     "line": "LVL 3 - Tactical Cooldown (Tactical cooldown reduced by 5s) replaced by Silence (Landing from a Tactical leap releases an AOE pulse that silences enemies)",
-     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
-     "post": "1847920302249345"
-    },
-    {
-     "name": "Revenant",
-     "dir": 1,
-     "date": 1793645933,
-     "line": "LVL 3 - Agile Assassin (Tactical attack and charge time faster) replaced by No Escape (Tactical refreshes when an enemy is marked by Passive)",
      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
      "post": "1847920302249345"
     }
@@ -260,6 +227,39 @@
      "dir": 1,
      "date": 1793645933,
      "line": "Added Executioner Hop-Up",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    }
+   ]
+  },
+  {
+   "name": "Revenant",
+   "call": "buff",
+   "score": 0.56,
+   "confidence": "low",
+   "why": "recently buffed (trend +1.6)",
+   "evidence": [
+    {
+     "name": "Revenant",
+     "dir": 1,
+     "date": 1793645933,
+     "line": "LVL 2 - Ultimate Cooldown (Ultimate cooldown reduced by 30s) replaced by Ever Lasting (10s Ult extension time on knock)",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    },
+    {
+     "name": "Revenant",
+     "dir": 1,
+     "date": 1793645933,
+     "line": "LVL 3 - Tactical Cooldown (Tactical cooldown reduced by 5s) replaced by Silence (Landing from a Tactical leap releases an AOE pulse that silences enemies)",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    },
+    {
+     "name": "Revenant",
+     "dir": 1,
+     "date": 1793645933,
+     "line": "LVL 3 - Agile Assassin (Tactical attack and charge time faster) replaced by No Escape (Tactical refreshes when an enemy is marked by Passive)",
      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
      "post": "1847920302249345"
     }
@@ -369,7 +369,7 @@
    "call": "buff",
    "score": 0.4,
    "confidence": "low",
-   "why": "recently buffed (trend +1.2)",
+   "why": "recently buffed (trend +1.1)",
    "evidence": [
     {
      "name": "Rampart",
