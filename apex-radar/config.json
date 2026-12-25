@@ -1,0 +1,11 @@
+{
+ "legends": ["Bangalore","Bloodhound","Gibraltar","Lifeline","Pathfinder","Wraith","Caustic","Mirage","Octane","Wattson","Crypto","Revenant","Loba","Rampart","Horizon","Fuse","Valkyrie","Seer","Ash","Mad Maggie","Newcastle","Vantage","Catalyst","Ballistic","Conduit","Alter","Sparrow","Axle"],
+ "weapons": ["R-301","Flatline","Hemlok","Havoc","Nemesis","Alternator","Prowler","R-99","Volt","C.A.R.","Devotion","L-STAR","Spitfire","Rampage","G7 Scout","Triple Take","30-30","Bocek","Charge Rifle","Longbow","Kraber","Sentinel","EVA-8","Mastiff","Mozambique","Peacekeeper","RE-45","P2020","Wingman"],
+ "tags": {
+  "movement": ["Axle","Octane","Pathfinder","Wraith","Horizon","Valkyrie","Ash","Sparrow","Alter"],
+  "area denial": ["Caustic","Wattson","Catalyst","Rampart"],
+  "recon": ["Bloodhound","Seer","Crypto","Vantage","Sparrow"],
+  "defence": ["Gibraltar","Newcastle","Lifeline","Conduit"]
+ },
+ "counters": [["movement","area denial"],["recon","movement"],["defence","area denial"]]
+}
