@@ -139,3 +139,31 @@ b{{display:inline-block;width:3rem}}.buff{{color:#1a9b6c}}.nerf{{color:#e0483e}}
 <p>Updated {datetime.now(timezone.utc):%d %b %Y %H:%M} UTC from {n_posts} posts. Backtest: {e(score)}.</p>
 {rows or "<p>No calls yet. Run a fetch or add usage data to meta.csv.</p>"}
 <h2>Possible clashes</h2><ul>{"".join(f"<li>{e(c)}</li>" for c in clash) or "<li>None flagged.</li>"}</ul>"""
+
+def main():
+    a = argparse.ArgumentParser()
+    a.add_argument("--offline", action="store_true", help="skip fetching, use saved data")
+    args = a.parse_args()
+    STORE.parent.mkdir(exist_ok=True)
+    posts = json.loads(STORE.read_text()) if STORE.exists() else {}
+    if not args.offline:
+        try:
+            posts = fetch(posts); STORE.write_text(json.dumps(posts))
+        except Exception as ex:
+            print(f"Fetch failed ({ex}); using saved data.")
+            if not posts: raise SystemExit(1)
+    # drop your own notes (e.g. copied from ea.com) in notes/YYYY-MM-DD.txt
+    for f in (ROOT / "notes").glob("*.txt"):
+        posts[f.name] = {"gid": f.name, "title": "patch notes", "url": "", "contents": f.read_text(),
+                         "date": int(datetime.fromisoformat(f.stem[:10]).replace(tzinfo=timezone.utc).timestamp())}
+    now = time.time()
+    ch = changes(sorted(posts.values(), key=lambda p: p["date"]))
+    preds, clash, score = predict(ch, now, usage(now)), clashes(ch, now), backtest(ch)
+    (ROOT / "report.html").write_text(report(preds, clash, score, len(posts)), encoding="utf-8")
+    (ROOT / "predictions.json").write_text(json.dumps(
+        {"made": datetime.now(timezone.utc).isoformat(), "predictions": preds}, indent=1))
+    print(f"{len(posts)} posts, {len(ch)} changes parsed. Backtest: {score}")
+    for p in preds[:10]: print(f"  {p['call']:4} {p['name']:14} {p['confidence']:6} {p['why']}")
+
+if __name__ == "__main__":
+    main()
