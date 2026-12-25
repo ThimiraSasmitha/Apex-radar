@@ -31,3 +31,9 @@ def lines(text):
     text = re.sub(r"\[[^\]]*\]|<[^>]+>|\{STEAM[^}]*\}\S*", "", text)
     return [l.strip(" -*•\t") for l in html.unescape(text).split("\n") if l.strip(" -*•\t")]
 
+def found(line):
+    return [n for n in CFG["legends"] + CFG["weapons"]
+            if re.search(rf"(?<![\w-]){re.escape(n)}(?![\w-])", line, re.I if n not in ("Ash", "Volt", "Alter", "Fuse") else 0)]
+
+LOWER_IS_GOOD = r"cooldown|reload|recoil|delay|charge time|wind.?up|cost|spread|deploy time|cast time|draw time"
+
