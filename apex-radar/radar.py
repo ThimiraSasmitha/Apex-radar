@@ -153,7 +153,6 @@ def main():
         except Exception as ex:
             print(f"Fetch failed ({ex}); using saved data.")
             if not posts: raise SystemExit(1)
-    # drop your own notes (e.g. copied from ea.com) in notes/YYYY-MM-DD.txt
     for f in (ROOT / "notes").glob("*.txt"):
         posts[f.name] = {"gid": f.name, "title": "patch notes", "url": "", "contents": f.read_text(),
                          "date": int(datetime.fromisoformat(f.stem[:10]).replace(tzinfo=timezone.utc).timestamp())}
