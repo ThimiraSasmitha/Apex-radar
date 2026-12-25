@@ -104,3 +104,9 @@ def predict(ch, now, use):
                         "confidence": conf, "why": "; ".join(why), "evidence": mine[-3:]})
     return sorted(res, key=lambda r: -abs(r["score"]))
 
+def clashes(ch, now):
+    recent = [c for c in ch if now - c["date"] < 90 * DAY]
+    total = {t: sum(c["dir"] for c in recent if c["name"] in m) for t, m in CFG["tags"].items()}
+    return [f"{a} ({total[a]:+d}) vs its counterpart {b} ({total[b]:+d}) over 90 days"
+            for a, b in CFG["counters"] if abs(total[a] - total[b]) >= 4]
+
