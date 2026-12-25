@@ -72,3 +72,13 @@ def changes(posts):
                     out.append({"name": n, "dir": d, "date": p["date"], "line": line, "url": p["url"], "post": p["gid"]})
     return out
 
+def usage(now):
+    rows = {}
+    path = ROOT / "meta.csv"
+    if path.exists():
+        for r in csv.DictReader(path.open()):
+            t = datetime.fromisoformat(r["date"]).replace(tzinfo=timezone.utc).timestamp()
+            if t <= now and now - t < 45 * DAY and t >= rows.get(r["name"], (0, 0))[0]:
+                rows[r["name"]] = (t, float(r["usage_percent"]))
+    return {k: v[1] for k, v in rows.items()}
+
