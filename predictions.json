@@ -1,12 +1,12 @@
 {
- "made": "2026-12-25T22:58:56.288322+00:00",
+ "made": "2026-12-26T05:57:51.477151+00:00",
  "predictions": [
   {
    "name": "C.A.R.",
    "call": "nerf",
    "score": -2.86,
    "confidence": "medium",
-   "why": "recently nerfed (trend -2.5); usage high at 20.8%",
+   "why": "recently nerfed (trend -2.4); usage high at 20.8%",
    "evidence": [
     {
      "name": "C.A.R.",
@@ -39,7 +39,7 @@
    "call": "nerf",
    "score": -1.38,
    "confidence": "low",
-   "why": "recently nerfed (trend -4.0)",
+   "why": "recently nerfed (trend -3.9)",
    "evidence": [
     {
      "name": "Axle",
@@ -70,7 +70,7 @@
   {
    "name": "Nemesis",
    "call": "nerf",
-   "score": -1.37,
+   "score": -1.36,
    "confidence": "low",
    "why": "recently nerfed (trend -3.9)",
    "evidence": [
@@ -103,7 +103,7 @@
   {
    "name": "Hemlok",
    "call": "nerf",
-   "score": -0.96,
+   "score": -0.95,
    "confidence": "low",
    "why": "recently nerfed (trend -2.7)",
    "evidence": [
@@ -136,7 +136,7 @@
   {
    "name": "Lifeline",
    "call": "buff",
-   "score": 0.61,
+   "score": 0.6,
    "confidence": "low",
    "why": "recently buffed (trend +1.7)",
    "evidence": [
@@ -270,7 +270,7 @@
    "call": "nerf",
    "score": -0.51,
    "confidence": "low",
-   "why": "recently nerfed (trend -1.5)",
+   "why": "recently nerfed (trend -1.4)",
    "evidence": [
     {
      "name": "L-STAR",
