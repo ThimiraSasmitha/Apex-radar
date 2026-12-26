@@ -1,10 +1,10 @@
 {
- "made": "2026-12-26T05:57:51.477151+00:00",
+ "made": "2026-12-26T13:12:04.623240+00:00",
  "predictions": [
   {
    "name": "C.A.R.",
    "call": "nerf",
-   "score": -2.86,
+   "score": -2.85,
    "confidence": "medium",
    "why": "recently nerfed (trend -2.4); usage high at 20.8%",
    "evidence": [
@@ -37,7 +37,7 @@
   {
    "name": "Axle",
    "call": "nerf",
-   "score": -1.38,
+   "score": -1.37,
    "confidence": "low",
    "why": "recently nerfed (trend -3.9)",
    "evidence": [
@@ -268,7 +268,7 @@
   {
    "name": "L-STAR",
    "call": "nerf",
-   "score": -0.51,
+   "score": -0.5,
    "confidence": "low",
    "why": "recently nerfed (trend -1.4)",
    "evidence": [
@@ -301,7 +301,7 @@
   {
    "name": "Bloodhound",
    "call": "buff",
-   "score": 0.49,
+   "score": 0.48,
    "confidence": "low",
    "why": "recently buffed (trend +1.4)",
    "evidence": [
@@ -334,7 +334,7 @@
   {
    "name": "Alter",
    "call": "buff",
-   "score": 0.45,
+   "score": 0.44,
    "confidence": "low",
    "why": "recently buffed (trend +1.3)",
    "evidence": [
@@ -361,39 +361,6 @@
      "line": "Capture Progress is faster when multiple teammates are present",
      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
      "post": "1847920302249345"
-    }
-   ]
-  },
-  {
-   "name": "Rampart",
-   "call": "buff",
-   "score": 0.4,
-   "confidence": "low",
-   "why": "recently buffed (trend +1.1)",
-   "evidence": [
-    {
-     "name": "Rampart",
-     "dir": -1,
-     "date": 1785775720,
-     "line": "Wall deployment time reduced by 0.5s",
-     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1839676055895320",
-     "post": "1839676055895320"
-    },
-    {
-     "name": "Rampart",
-     "dir": 1,
-     "date": 1785775720,
-     "line": "Increased base move speed while firing or spinning Sheila (was 70, now 104)",
-     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1839676055895320",
-     "post": "1839676055895320"
-    },
-    {
-     "name": "Rampart",
-     "dir": 1,
-     "date": 1785775720,
-     "line": "This matches the previous movement speed with the Ramped Up Upgrade. Ramped Up still upgrades base move speed by the same amount as before (takes you from 104 to 139)",
-     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1839676055895320",
-     "post": "1839676055895320"
     }
    ]
   }
