@@ -1,5 +1,5 @@
 {
- "made": "2026-12-26T13:12:04.623240+00:00",
+ "made": "2026-12-26T21:53:43.294830+00:00",
  "predictions": [
   {
    "name": "C.A.R.",
@@ -70,7 +70,7 @@
   {
    "name": "Nemesis",
    "call": "nerf",
-   "score": -1.36,
+   "score": -1.35,
    "confidence": "low",
    "why": "recently nerfed (trend -3.9)",
    "evidence": [
@@ -103,7 +103,7 @@
   {
    "name": "Hemlok",
    "call": "nerf",
-   "score": -0.95,
+   "score": -0.94,
    "confidence": "low",
    "why": "recently nerfed (trend -2.7)",
    "evidence": [
@@ -171,7 +171,7 @@
    "call": "nerf",
    "score": -0.58,
    "confidence": "low",
-   "why": "recently nerfed (trend -1.7)",
+   "why": "recently nerfed (trend -1.6)",
    "evidence": [
     {
      "name": "Prowler",
@@ -194,39 +194,6 @@
      "dir": -1,
      "date": 1793645933,
      "line": "Reduced rate of fire multiplier from 1.2x to 1.1x on:",
-     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
-     "post": "1847920302249345"
-    }
-   ]
-  },
-  {
-   "name": "Mozambique",
-   "call": "buff",
-   "score": 0.57,
-   "confidence": "low",
-   "why": "recently buffed (trend +1.6)",
-   "evidence": [
-    {
-     "name": "Mozambique",
-     "dir": 1,
-     "date": 1793645933,
-     "line": "Damage per pellet increased from 17 to 18",
-     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
-     "post": "1847920302249345"
-    },
-    {
-     "name": "Mozambique",
-     "dir": 1,
-     "date": 1793645933,
-     "line": "Decreased reload speed",
-     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
-     "post": "1847920302249345"
-    },
-    {
-     "name": "Mozambique",
-     "dir": 1,
-     "date": 1793645933,
-     "line": "Added Executioner Hop-Up",
      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
      "post": "1847920302249345"
     }
@@ -260,6 +227,39 @@
      "dir": 1,
      "date": 1793645933,
      "line": "LVL 3 - Agile Assassin (Tactical attack and charge time faster) replaced by No Escape (Tactical refreshes when an enemy is marked by Passive)",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    }
+   ]
+  },
+  {
+   "name": "Mozambique",
+   "call": "buff",
+   "score": 0.56,
+   "confidence": "low",
+   "why": "recently buffed (trend +1.6)",
+   "evidence": [
+    {
+     "name": "Mozambique",
+     "dir": 1,
+     "date": 1793645933,
+     "line": "Damage per pellet increased from 17 to 18",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    },
+    {
+     "name": "Mozambique",
+     "dir": 1,
+     "date": 1793645933,
+     "line": "Decreased reload speed",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    },
+    {
+     "name": "Mozambique",
+     "dir": 1,
+     "date": 1793645933,
+     "line": "Added Executioner Hop-Up",
      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
      "post": "1847920302249345"
     }
