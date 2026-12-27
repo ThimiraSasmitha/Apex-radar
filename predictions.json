@@ -1,5 +1,5 @@
 {
- "made": "2026-12-27T05:50:13.573404+00:00",
+ "made": "2026-12-27T08:14:07.420508+00:00",
  "predictions": [
   {
    "name": "C.A.R.",
@@ -72,7 +72,7 @@
    "call": "nerf",
    "score": -1.35,
    "confidence": "low",
-   "why": "recently nerfed (trend -3.9)",
+   "why": "recently nerfed (trend -3.8)",
    "evidence": [
     {
      "name": "Nemesis",
