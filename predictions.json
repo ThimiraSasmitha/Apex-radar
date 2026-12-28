@@ -1,5 +1,5 @@
 {
- "made": "2026-12-27T22:20:26.150526+00:00",
+ "made": "2026-12-28T06:43:34.265002+00:00",
  "predictions": [
   {
    "name": "C.A.R.",
@@ -39,7 +39,7 @@
    "call": "nerf",
    "score": -1.35,
    "confidence": "low",
-   "why": "recently nerfed (trend -3.9)",
+   "why": "recently nerfed (trend -3.8)",
    "evidence": [
     {
      "name": "Axle",
@@ -70,7 +70,7 @@
   {
    "name": "Nemesis",
    "call": "nerf",
-   "score": -1.34,
+   "score": -1.33,
    "confidence": "low",
    "why": "recently nerfed (trend -3.8)",
    "evidence": [
@@ -200,39 +200,6 @@
    ]
   },
   {
-   "name": "Mozambique",
-   "call": "buff",
-   "score": 0.56,
-   "confidence": "low",
-   "why": "recently buffed (trend +1.6)",
-   "evidence": [
-    {
-     "name": "Mozambique",
-     "dir": 1,
-     "date": 1793645933,
-     "line": "Damage per pellet increased from 17 to 18",
-     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
-     "post": "1847920302249345"
-    },
-    {
-     "name": "Mozambique",
-     "dir": 1,
-     "date": 1793645933,
-     "line": "Decreased reload speed",
-     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
-     "post": "1847920302249345"
-    },
-    {
-     "name": "Mozambique",
-     "dir": 1,
-     "date": 1793645933,
-     "line": "Added Executioner Hop-Up",
-     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
-     "post": "1847920302249345"
-    }
-   ]
-  },
-  {
    "name": "Revenant",
    "call": "buff",
    "score": 0.55,
@@ -266,9 +233,42 @@
    ]
   },
   {
+   "name": "Mozambique",
+   "call": "buff",
+   "score": 0.55,
+   "confidence": "low",
+   "why": "recently buffed (trend +1.6)",
+   "evidence": [
+    {
+     "name": "Mozambique",
+     "dir": 1,
+     "date": 1793645933,
+     "line": "Damage per pellet increased from 17 to 18",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    },
+    {
+     "name": "Mozambique",
+     "dir": 1,
+     "date": 1793645933,
+     "line": "Decreased reload speed",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    },
+    {
+     "name": "Mozambique",
+     "dir": 1,
+     "date": 1793645933,
+     "line": "Added Executioner Hop-Up",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    }
+   ]
+  },
+  {
    "name": "L-STAR",
    "call": "nerf",
-   "score": -0.5,
+   "score": -0.49,
    "confidence": "low",
    "why": "recently nerfed (trend -1.4)",
    "evidence": [
