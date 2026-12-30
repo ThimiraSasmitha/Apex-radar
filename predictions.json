@@ -1,10 +1,10 @@
 {
- "made": "2026-12-30T06:35:29.923543+00:00",
+ "made": "2026-12-30T19:36:47.303673+00:00",
  "predictions": [
   {
    "name": "C.A.R.",
    "call": "nerf",
-   "score": -2.82,
+   "score": -2.81,
    "confidence": "medium",
    "why": "recently nerfed (trend -2.3); usage high at 20.8%",
    "evidence": [
@@ -37,9 +37,9 @@
   {
    "name": "Axle",
    "call": "nerf",
-   "score": -1.32,
+   "score": -1.31,
    "confidence": "low",
-   "why": "recently nerfed (trend -3.8)",
+   "why": "recently nerfed (trend -3.7)",
    "evidence": [
     {
      "name": "Axle",
@@ -70,7 +70,7 @@
   {
    "name": "Nemesis",
    "call": "nerf",
-   "score": -1.3,
+   "score": -1.29,
    "confidence": "low",
    "why": "recently nerfed (trend -3.7)",
    "evidence": [
@@ -103,7 +103,7 @@
   {
    "name": "Hemlok",
    "call": "nerf",
-   "score": -0.91,
+   "score": -0.9,
    "confidence": "low",
    "why": "recently nerfed (trend -2.6)",
    "evidence": [
@@ -136,7 +136,7 @@
   {
    "name": "Lifeline",
    "call": "buff",
-   "score": 0.58,
+   "score": 0.57,
    "confidence": "low",
    "why": "recently buffed (trend +1.6)",
    "evidence": [
@@ -200,39 +200,6 @@
    ]
   },
   {
-   "name": "Revenant",
-   "call": "buff",
-   "score": 0.54,
-   "confidence": "low",
-   "why": "recently buffed (trend +1.5)",
-   "evidence": [
-    {
-     "name": "Revenant",
-     "dir": 1,
-     "date": 1793645933,
-     "line": "LVL 2 - Ultimate Cooldown (Ultimate cooldown reduced by 30s) replaced by Ever Lasting (10s Ult extension time on knock)",
-     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
-     "post": "1847920302249345"
-    },
-    {
-     "name": "Revenant",
-     "dir": 1,
-     "date": 1793645933,
-     "line": "LVL 3 - Tactical Cooldown (Tactical cooldown reduced by 5s) replaced by Silence (Landing from a Tactical leap releases an AOE pulse that silences enemies)",
-     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
-     "post": "1847920302249345"
-    },
-    {
-     "name": "Revenant",
-     "dir": 1,
-     "date": 1793645933,
-     "line": "LVL 3 - Agile Assassin (Tactical attack and charge time faster) replaced by No Escape (Tactical refreshes when an enemy is marked by Passive)",
-     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
-     "post": "1847920302249345"
-    }
-   ]
-  },
-  {
    "name": "Mozambique",
    "call": "buff",
    "score": 0.54,
@@ -260,6 +227,39 @@
      "dir": 1,
      "date": 1793645933,
      "line": "Added Executioner Hop-Up",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    }
+   ]
+  },
+  {
+   "name": "Revenant",
+   "call": "buff",
+   "score": 0.53,
+   "confidence": "low",
+   "why": "recently buffed (trend +1.5)",
+   "evidence": [
+    {
+     "name": "Revenant",
+     "dir": 1,
+     "date": 1793645933,
+     "line": "LVL 2 - Ultimate Cooldown (Ultimate cooldown reduced by 30s) replaced by Ever Lasting (10s Ult extension time on knock)",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    },
+    {
+     "name": "Revenant",
+     "dir": 1,
+     "date": 1793645933,
+     "line": "LVL 3 - Tactical Cooldown (Tactical cooldown reduced by 5s) replaced by Silence (Landing from a Tactical leap releases an AOE pulse that silences enemies)",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    },
+    {
+     "name": "Revenant",
+     "dir": 1,
+     "date": 1793645933,
+     "line": "LVL 3 - Agile Assassin (Tactical attack and charge time faster) replaced by No Escape (Tactical refreshes when an enemy is marked by Passive)",
      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
      "post": "1847920302249345"
     }
@@ -334,7 +334,7 @@
   {
    "name": "Alter",
    "call": "buff",
-   "score": 0.43,
+   "score": 0.42,
    "confidence": "low",
    "why": "recently buffed (trend +1.2)",
    "evidence": [
