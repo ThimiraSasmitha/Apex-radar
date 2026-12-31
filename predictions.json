@@ -1,5 +1,5 @@
 {
- "made": "2026-12-30T19:36:47.303673+00:00",
+ "made": "2026-12-31T06:28:28.364835+00:00",
  "predictions": [
   {
    "name": "C.A.R.",
@@ -37,7 +37,7 @@
   {
    "name": "Axle",
    "call": "nerf",
-   "score": -1.31,
+   "score": -1.3,
    "confidence": "low",
    "why": "recently nerfed (trend -3.7)",
    "evidence": [
