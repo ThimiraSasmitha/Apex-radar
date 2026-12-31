@@ -1,10 +1,10 @@
 {
- "made": "2026-12-31T06:28:28.364835+00:00",
+ "made": "2026-12-31T19:53:31.646367+00:00",
  "predictions": [
   {
    "name": "C.A.R.",
    "call": "nerf",
-   "score": -2.81,
+   "score": -2.8,
    "confidence": "medium",
    "why": "recently nerfed (trend -2.3); usage high at 20.8%",
    "evidence": [
@@ -37,7 +37,7 @@
   {
    "name": "Axle",
    "call": "nerf",
-   "score": -1.3,
+   "score": -1.29,
    "confidence": "low",
    "why": "recently nerfed (trend -3.7)",
    "evidence": [
@@ -70,7 +70,7 @@
   {
    "name": "Nemesis",
    "call": "nerf",
-   "score": -1.29,
+   "score": -1.28,
    "confidence": "low",
    "why": "recently nerfed (trend -3.7)",
    "evidence": [
@@ -103,7 +103,7 @@
   {
    "name": "Hemlok",
    "call": "nerf",
-   "score": -0.9,
+   "score": -0.89,
    "confidence": "low",
    "why": "recently nerfed (trend -2.6)",
    "evidence": [
@@ -169,7 +169,7 @@
   {
    "name": "Prowler",
    "call": "nerf",
-   "score": -0.55,
+   "score": -0.54,
    "confidence": "low",
    "why": "recently nerfed (trend -1.6)",
    "evidence": [
@@ -194,39 +194,6 @@
      "dir": -1,
      "date": 1793645933,
      "line": "Reduced rate of fire multiplier from 1.2x to 1.1x on:",
-     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
-     "post": "1847920302249345"
-    }
-   ]
-  },
-  {
-   "name": "Mozambique",
-   "call": "buff",
-   "score": 0.54,
-   "confidence": "low",
-   "why": "recently buffed (trend +1.5)",
-   "evidence": [
-    {
-     "name": "Mozambique",
-     "dir": 1,
-     "date": 1793645933,
-     "line": "Damage per pellet increased from 17 to 18",
-     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
-     "post": "1847920302249345"
-    },
-    {
-     "name": "Mozambique",
-     "dir": 1,
-     "date": 1793645933,
-     "line": "Decreased reload speed",
-     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
-     "post": "1847920302249345"
-    },
-    {
-     "name": "Mozambique",
-     "dir": 1,
-     "date": 1793645933,
-     "line": "Added Executioner Hop-Up",
      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
      "post": "1847920302249345"
     }
@@ -266,9 +233,42 @@
    ]
   },
   {
+   "name": "Mozambique",
+   "call": "buff",
+   "score": 0.53,
+   "confidence": "low",
+   "why": "recently buffed (trend +1.5)",
+   "evidence": [
+    {
+     "name": "Mozambique",
+     "dir": 1,
+     "date": 1793645933,
+     "line": "Damage per pellet increased from 17 to 18",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    },
+    {
+     "name": "Mozambique",
+     "dir": 1,
+     "date": 1793645933,
+     "line": "Decreased reload speed",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    },
+    {
+     "name": "Mozambique",
+     "dir": 1,
+     "date": 1793645933,
+     "line": "Added Executioner Hop-Up",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    }
+   ]
+  },
+  {
    "name": "L-STAR",
    "call": "nerf",
-   "score": -0.48,
+   "score": -0.47,
    "confidence": "low",
    "why": "recently nerfed (trend -1.4)",
    "evidence": [
