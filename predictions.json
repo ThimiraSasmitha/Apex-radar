@@ -1,10 +1,10 @@
 {
- "made": "2027-01-01T06:59:10.185471+00:00",
+ "made": "2027-01-01T19:54:42.065766+00:00",
  "predictions": [
   {
    "name": "C.A.R.",
    "call": "nerf",
-   "score": -2.8,
+   "score": -2.79,
    "confidence": "medium",
    "why": "recently nerfed (trend -2.3); usage high at 20.8%",
    "evidence": [
@@ -37,7 +37,7 @@
   {
    "name": "Axle",
    "call": "nerf",
-   "score": -1.29,
+   "score": -1.28,
    "confidence": "low",
    "why": "recently nerfed (trend -3.7)",
    "evidence": [
@@ -70,7 +70,7 @@
   {
    "name": "Nemesis",
    "call": "nerf",
-   "score": -1.27,
+   "score": -1.26,
    "confidence": "low",
    "why": "recently nerfed (trend -3.6)",
    "evidence": [
@@ -103,7 +103,7 @@
   {
    "name": "Hemlok",
    "call": "nerf",
-   "score": -0.89,
+   "score": -0.88,
    "confidence": "low",
    "why": "recently nerfed (trend -2.5)",
    "evidence": [
@@ -334,7 +334,7 @@
   {
    "name": "Alter",
    "call": "buff",
-   "score": 0.42,
+   "score": 0.41,
    "confidence": "low",
    "why": "recently buffed (trend +1.2)",
    "evidence": [
