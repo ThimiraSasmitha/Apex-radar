@@ -1,5 +1,5 @@
 {
- "made": "2026-12-31T19:53:31.646367+00:00",
+ "made": "2027-01-01T06:59:10.185471+00:00",
  "predictions": [
   {
    "name": "C.A.R.",
@@ -70,9 +70,9 @@
   {
    "name": "Nemesis",
    "call": "nerf",
-   "score": -1.28,
+   "score": -1.27,
    "confidence": "low",
-   "why": "recently nerfed (trend -3.7)",
+   "why": "recently nerfed (trend -3.6)",
    "evidence": [
     {
      "name": "Nemesis",
@@ -105,7 +105,7 @@
    "call": "nerf",
    "score": -0.89,
    "confidence": "low",
-   "why": "recently nerfed (trend -2.6)",
+   "why": "recently nerfed (trend -2.5)",
    "evidence": [
     {
      "name": "Hemlok",
@@ -136,7 +136,7 @@
   {
    "name": "Lifeline",
    "call": "buff",
-   "score": 0.57,
+   "score": 0.56,
    "confidence": "low",
    "why": "recently buffed (trend +1.6)",
    "evidence": [
@@ -171,7 +171,7 @@
    "call": "nerf",
    "score": -0.54,
    "confidence": "low",
-   "why": "recently nerfed (trend -1.6)",
+   "why": "recently nerfed (trend -1.5)",
    "evidence": [
     {
      "name": "Prowler",
@@ -194,39 +194,6 @@
      "dir": -1,
      "date": 1793645933,
      "line": "Reduced rate of fire multiplier from 1.2x to 1.1x on:",
-     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
-     "post": "1847920302249345"
-    }
-   ]
-  },
-  {
-   "name": "Revenant",
-   "call": "buff",
-   "score": 0.53,
-   "confidence": "low",
-   "why": "recently buffed (trend +1.5)",
-   "evidence": [
-    {
-     "name": "Revenant",
-     "dir": 1,
-     "date": 1793645933,
-     "line": "LVL 2 - Ultimate Cooldown (Ultimate cooldown reduced by 30s) replaced by Ever Lasting (10s Ult extension time on knock)",
-     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
-     "post": "1847920302249345"
-    },
-    {
-     "name": "Revenant",
-     "dir": 1,
-     "date": 1793645933,
-     "line": "LVL 3 - Tactical Cooldown (Tactical cooldown reduced by 5s) replaced by Silence (Landing from a Tactical leap releases an AOE pulse that silences enemies)",
-     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
-     "post": "1847920302249345"
-    },
-    {
-     "name": "Revenant",
-     "dir": 1,
-     "date": 1793645933,
-     "line": "LVL 3 - Agile Assassin (Tactical attack and charge time faster) replaced by No Escape (Tactical refreshes when an enemy is marked by Passive)",
      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
      "post": "1847920302249345"
     }
@@ -266,11 +233,44 @@
    ]
   },
   {
+   "name": "Revenant",
+   "call": "buff",
+   "score": 0.52,
+   "confidence": "low",
+   "why": "recently buffed (trend +1.5)",
+   "evidence": [
+    {
+     "name": "Revenant",
+     "dir": 1,
+     "date": 1793645933,
+     "line": "LVL 2 - Ultimate Cooldown (Ultimate cooldown reduced by 30s) replaced by Ever Lasting (10s Ult extension time on knock)",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    },
+    {
+     "name": "Revenant",
+     "dir": 1,
+     "date": 1793645933,
+     "line": "LVL 3 - Tactical Cooldown (Tactical cooldown reduced by 5s) replaced by Silence (Landing from a Tactical leap releases an AOE pulse that silences enemies)",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    },
+    {
+     "name": "Revenant",
+     "dir": 1,
+     "date": 1793645933,
+     "line": "LVL 3 - Agile Assassin (Tactical attack and charge time faster) replaced by No Escape (Tactical refreshes when an enemy is marked by Passive)",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    }
+   ]
+  },
+  {
    "name": "L-STAR",
    "call": "nerf",
    "score": -0.47,
    "confidence": "low",
-   "why": "recently nerfed (trend -1.4)",
+   "why": "recently nerfed (trend -1.3)",
    "evidence": [
     {
      "name": "L-STAR",
@@ -301,7 +301,7 @@
   {
    "name": "Bloodhound",
    "call": "buff",
-   "score": 0.46,
+   "score": 0.45,
    "confidence": "low",
    "why": "recently buffed (trend +1.3)",
    "evidence": [
