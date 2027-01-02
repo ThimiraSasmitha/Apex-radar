@@ -1,5 +1,5 @@
 {
- "made": "2027-01-01T19:54:42.065766+00:00",
+ "made": "2027-01-02T06:27:04.720587+00:00",
  "predictions": [
   {
    "name": "C.A.R.",
@@ -37,9 +37,9 @@
   {
    "name": "Axle",
    "call": "nerf",
-   "score": -1.28,
+   "score": -1.27,
    "confidence": "low",
-   "why": "recently nerfed (trend -3.7)",
+   "why": "recently nerfed (trend -3.6)",
    "evidence": [
     {
      "name": "Axle",
@@ -200,39 +200,6 @@
    ]
   },
   {
-   "name": "Mozambique",
-   "call": "buff",
-   "score": 0.53,
-   "confidence": "low",
-   "why": "recently buffed (trend +1.5)",
-   "evidence": [
-    {
-     "name": "Mozambique",
-     "dir": 1,
-     "date": 1793645933,
-     "line": "Damage per pellet increased from 17 to 18",
-     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
-     "post": "1847920302249345"
-    },
-    {
-     "name": "Mozambique",
-     "dir": 1,
-     "date": 1793645933,
-     "line": "Decreased reload speed",
-     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
-     "post": "1847920302249345"
-    },
-    {
-     "name": "Mozambique",
-     "dir": 1,
-     "date": 1793645933,
-     "line": "Added Executioner Hop-Up",
-     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
-     "post": "1847920302249345"
-    }
-   ]
-  },
-  {
    "name": "Revenant",
    "call": "buff",
    "score": 0.52,
@@ -260,6 +227,39 @@
      "dir": 1,
      "date": 1793645933,
      "line": "LVL 3 - Agile Assassin (Tactical attack and charge time faster) replaced by No Escape (Tactical refreshes when an enemy is marked by Passive)",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    }
+   ]
+  },
+  {
+   "name": "Mozambique",
+   "call": "buff",
+   "score": 0.52,
+   "confidence": "low",
+   "why": "recently buffed (trend +1.5)",
+   "evidence": [
+    {
+     "name": "Mozambique",
+     "dir": 1,
+     "date": 1793645933,
+     "line": "Damage per pellet increased from 17 to 18",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    },
+    {
+     "name": "Mozambique",
+     "dir": 1,
+     "date": 1793645933,
+     "line": "Decreased reload speed",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
+     "post": "1847920302249345"
+    },
+    {
+     "name": "Mozambique",
+     "dir": 1,
+     "date": 1793645933,
+     "line": "Added Executioner Hop-Up",
      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302249345",
      "post": "1847920302249345"
     }
